@@ -86,6 +86,16 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "ANT GUTTERS",
+        "description": "ANT GUTTERS — blue grid-gutter face, Ant Design\nThe whole screen is covered in light and dark blue cards following the Ant Design UI, \n\nEvery stroke of the digits connects to the edge of the screen, joining up with the band's black bezel\n\nI wanted to try a clever way to bring the black bezel at the screen edge, which can't be removed, into the way the digits describe the time\n\nIn AOD it dims, and the digits leave their outlines\n\nCurrently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6, with more support coming in the future. \nUpdate: added a REDMI Watch 6 version\n\nDue to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好"
+      },
+      "ja": {
+        "name": "ANT GUTTERS",
+        "description": "ANT GUTTERS — 青いグリッドの隙間の文字盤、Ant Design\n画面いっぱいに、Ant Design の UI に沿った濃淡さまざまな青いカードが敷き詰められています、\n\n数字の一画一画が画面の縁までつながり、バンドの黒いベゼルとひとつになります\n\n画面の縁にある取り除けない黒いベゼルを、数字で時刻を表す表現の一部に取り込む、ひと工夫のある方法を試してみたいと思いました\n\n常時表示(AOD)では暗くなり、数字は輪郭だけが残ります\n\n現在 Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6 に対応しています。今後さらに多くの機種に対応していきます。\n更新：REDMI Watch 6 版を追加しました\n\nAstroBox の仕様上、ライブフォトをアップロードできません。画面点灯時と AOD のアニメーションや、詳しい使い方の説明は、小紅書（RedNote）の @叫我Brin就好 をご覧ください。"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
